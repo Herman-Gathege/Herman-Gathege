@@ -1,130 +1,147 @@
-# 👋 Hi, I'm Herman Remington
+# 👋 Hi, I'm Herman Remington Gathege
 
- **Backend-Focused Full-Stack Engineer**  
- Kenya | Open to international opportunities & relocation  
- remingtonherman7@gmail.com  
- [LinkedIn](https://www.linkedin.com/in/herman-gathege-1a5197330) | [Portfolio](https://my-portfolio-7v1e.onrender.com)
+**Software Engineer | Backend-Focused Full-Stack Developer**
 
----
+Nairobi, Kenya · Open to International Opportunities & Relocation
 
-##  Profile
-
-Backend-focused full-stack engineer specializing in building **scalable SaaS platforms**, **REST APIs**, and **data-driven applications**.
-
-I have hands-on experience designing and developing systems that handle **payments, multi-tenant architectures, role-based access control, and real-time analytics**.
-
-Strong focus on **clean architecture, performance, and real-world business impact**.
+📬 remingtonherman7@gmail.com · [Portfolio](https://my-portfolio-7v1e.onrender.com) · [LinkedIn](https://www.linkedin.com/in/herman-gathege-1a5197330) 
 
 ---
 
-##  Core Technologies
+## 🏹 What I Do (In Simple Terms)
 
-- **Backend**: Python (Flask), SQLAlchemy, REST APIs  
-- **Frontend**: React.js, JavaScript (ES6+)  
-- **Databases**: PostgreSQL, MongoDB, SQLite  
-- **Systems**: JWT Authentication, Role-Based Access Control  
-- **Infrastructure & Tools**: Git, Postman, Supabase, Render  
-- **Payments**: Stripe, M-Pesa  
-- **Other**: API Design, System Architecture, Async Processing (Celery/Redis)
+I build **software that helps businesses run better**.
+
+Think of me as someone who creates the digital tools companies use every day—systems for managing payments, tracking inventory, handling payroll, and connecting different services so everything works smoothly together.
+
+**I turn business problems into working software.**
 
 ---
 
-##  What I Build
+## 💰 The Value I Bring
 
-- Scalable **SaaS platforms** for SMEs and startups  
-- Secure **backend APIs** and authentication systems  
-- **Multi-tenant systems** supporting multiple organizations  
-- **Financial & payment systems** (transactions, billing, payroll)  
-- Data-driven dashboards with **real-time analytics**
-
----
-
-##  Experience
-
-### Freelance Full-Stack Developer (2025 – Present)
-- Developed and deployed a **production-ready portfolio platform** for a client, optimized for performance and SEO.
-- Implemented **responsive UI systems** and improved discoverability via search optimization.
-- Delivered maintainable, scalable frontend architecture using vanilla JS and modular CSS.
-
-### Full-Stack Developer — Moringa School (2024)
-- Built multiple **full-stack applications** using Flask and React.
-- Designed and optimized **database schemas** and API structures.
-- Improved application performance through efficient data handling and query optimization.
-- Collaborated in team environments, contributing to faster delivery cycles and improved code quality.
+| What Companies Need | How I Deliver |
+|---------------------|---------------|
+| **Secure payment systems** | Built M-Pesa and Stripe integrations with reconciliation workflows |
+| **Multi-user platforms** | Designed role-based access so different users see what they need |
+| **Systems that scale** | Architected multi-tenant SaaS platforms serving multiple organizations |
+| **Reliable infrastructure** | Deployed and maintained production systems on Linux servers |
+| **Clear communication** | Translate complex requirements into functional software |
 
 ---
 
-##  Featured Projects
+## 🪓 My Toolbox
 
-###  SME Management SaaS Platform
-**Tech:** Flask, React, PostgreSQL  
+I work with modern, industry-standard technologies:
 
-Multi-tenant retail management system enabling businesses to manage:
-- Inventory and sales tracking  
-- Customer credit systems  
-- Supplier and purchase workflows  
-
-**Highlights:**
-- Designed scalable backend architecture  
-- Implemented transactional data handling for consistency  
-- Built role-based access system for multiple users  
+| Category | Technologies |
+|----------|-------------|
+| **Backend** | Python (FastAPI, Flask), PHP (Laravel), REST APIs, SQLAlchemy |
+| **Frontend** | React, TypeScript, JavaScript, responsive UI development |
+| **Databases** | PostgreSQL, MySQL, MariaDB, Redis, MongoDB |
+| **Infrastructure** | Docker, Linux/Ubuntu, Nginx, DigitalOcean, Git/GitHub |
+| **Integrations** | M-Pesa, Stripe, Twilio, OpenRouter, JWT/OAuth authentication |
+| **Enterprise** | ERPNext/Frappe, Celery, Prometheus monitoring |
 
 ---
 
-###  Hospital Management System  
-**Tech:** Flask, React, PostgreSQL, Supabase  
+## 🏗️ Featured Projects
 
-Full-stack healthcare platform for managing:
-- Patients, appointments, and billing  
-- Role-based dashboards for staff  
-- Real-time analytics and reporting  
+### 🏢 AlphaOne — Property Management Platform
+> *Helping landlords and property managers run operations from one place*
 
-**Highlights:**
-- JWT authentication and RBAC  
-- Real-time operational insights  
-- Modular backend architecture  
+Multi-tenant SaaS platform for managing properties, leases, residents, maintenance requests, and payment reviews—with organization-scoped data and role-based access control.
+
+**Tech:** Python · FastAPI · React · PostgreSQL · Redis · Docker · DigitalOcean
 
 ---
 
-###  E-Commerce Platform  
-**Tech:** React, Node.js, MongoDB, Stripe  
+### 🔔 FikaTu — Notification Infrastructure
+> *Reliable message delivery for business-critical alerts*
 
-Full-featured e-commerce system with:
-- Payment integration (Stripe)  
-- Product and inventory management  
-- Admin analytics dashboard  
+Provider-agnostic notification service with API-key authentication, delivery logs, retry mechanisms, and performance monitoring—designed for reliability at scale.
 
----
-
-###  Creative Marketplace Platform  
-**Tech:** React, Flask, PostgreSQL  
-
-Platform connecting artists with buyers globally:
-- User authentication and profiles  
-- Content management APIs  
-- Event and marketplace features  
+**Tech:** Python · FastAPI · PostgreSQL · Redis · Celery · Docker · Nginx · Prometheus
 
 ---
 
-##  Impact
+### 🍡 Mshikaki — Meeting & Decision Platform
+> *Turning meetings into accountable action items*
 
-- Improved system performance through optimized API and database design  
-- Built applications supporting **real-world business operations**  
-- Delivered scalable solutions for both **clients and production-level projects**
+Deployed on Kenya Broadcasting Corporation's intranet. Captures decisions, assigns owners with due dates, and maintains a tamper-proof audit trail—so nothing gets lost.
 
----
-
-##  Open to Opportunities
-
-Actively exploring **backend and full-stack engineering roles**, including relocation opportunities in Europe.
+**Tech:** Python · FastAPI · React · TypeScript · PostgreSQL · Docker · Linux
 
 ---
 
-##  Contact
+### 🚌 Tafi — School Transport Platform
+> *Real-time peace of mind for parents*
 
- remingtonherman7@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/herman-gathege-1a5197330)
+Parent-facing platform sending WhatsApp notifications for student boarding and drop-off events, built on a scalable FastAPI and React foundation.
+
+**Tech:** Python · TypeScript · FastAPI · React · PostgreSQL · Redis · DigitalOcean
 
 ---
 
-> “Code is like humor. When you have to explain it, it’s bad.”
+### 💰 Evolve Payroll & HR (Lixnet)
+> *End-to-end payroll processing for organizations*
+
+Contributed to an integrated payroll platform featuring employee management, salary advance workflows, payslip generation, and M-Pesa/bank disbursement with reconciliation.
+
+**Tech:** PHP · Laravel · React · PostgreSQL · JWT · Git
+
+---
+
+## 👔 Professional Experience
+
+**Co-founder & Full-Stack Developer** — Webloom Tech Kenya *(2024 – Present)*
+- Building business applications, SaaS products, and API integrations for SMEs
+- Leading product scope and frontend delivery for a lead-research and outreach system
+
+**ICT Innovation & ERP Developer Intern** — Kenya Broadcasting Corporation *(Apr 2026 – Apr 2027 expected)*
+- Configuring ERPNext/Frappe workflows for document handling and reporting
+- Deployed Mshikaki meeting platform on KBC intranet
+- Supporting internal tools on Linux servers
+
+**Full-Stack Developer** — Lixnet | Evolve Payroll & HR *(Oct 2025 – Jan 2026)*
+- Built payroll features including RBAC, salary advances, payslips, and M-Pesa disbursement
+- Developed REST APIs and React dashboards in an Agile team
+
+**Freelance Full-Stack Developer** — BRS Holding *(May 2025 – Jun 2025)*
+- Integrated OpenRouter AI service provider into existing content application
+- Deployed and configured application on Ubuntu server
+
+---
+
+## 🎓 Education & Training
+
+**Moringa School** — Full-Stack Software Engineering Certificate *(Completed November 2024)*
+- Intensive program covering backend and frontend development
+
+**Self-Directed Learning** *(2023 – 2024)*
+- UX/UI design fundamentals through independent study and projects
+
+---
+
+## 🌍 Languages
+
+- **English:** Fluent
+- **Swahili:** Fluent
+
+---
+
+## 🤝 Let's Connect
+
+I'm actively exploring **backend and full-stack engineering roles**, including international opportunities and relocation.
+
+Whether you're a recruiter looking for a reliable engineer or a developer who wants to collaborate—I'd love to hear from you.
+
+📧 **remingtonherman7@gmail.com**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/herman-gathege-1a5197330)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Work-2ea44f?style=flat&logo=googlechrome&logoColor=white)](https://my-portfolio-7v1e.onrender.com)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:remingtonherman7@gmail.com)
+
+---
+
+*"I believe great software should be invisible—it just works, and makes life easier for the people using it."*
